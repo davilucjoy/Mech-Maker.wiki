@@ -11,3 +11,5 @@ Versões:
 
 
 O APK Só Pode Desenvolver Na Uptodown. 
+
+Veja Isso: https://github.com/davilucjoy/Mech-Maker/wiki/Mech-Maker
